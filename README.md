@@ -10,7 +10,7 @@ npm install -g @7nohe/openapi-react-query-codegen@1.4.1
 
 # Steps to create new SDK
 
-Go to cd open api jason folder
+Go to cd open pi json folder
 1)combined_openapi delete this file
 2)npx openapi-merge-cli
 3)going to browser
